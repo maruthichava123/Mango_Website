@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 140" role="img" aria-label="Indiana Delights">
+  <defs>
+    <linearGradient id="mangoGrad" x1="15%" y1="10%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#F5C55B"/>
+      <stop offset="55%" stop-color="#E6A83D"/>
+      <stop offset="100%" stop-color="#C8561A"/>
+    </linearGradient>
+    <radialGradient id="mangoShine" cx="30%" cy="30%" r="35%">
+      <stop offset="0%" stop-color="#FFE8A8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFE8A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Mango mark -->
+  <g transform="translate(18, 22)">
+    <!-- Leaf -->
+    <path d="M 46 4 Q 74 -4 92 12 Q 86 30 58 24 Q 48 18 46 4 Z" fill="#3D5A3B"/>
+    <path d="M 52 12 Q 68 14 84 14" stroke="#243A23" stroke-width="0.9" fill="none" opacity="0.6"/>
+    <!-- Stem -->
+    <path d="M 44 10 L 44 20" stroke="#3D5A3B" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Mango body -->
+    <ellipse cx="42" cy="58" rx="36" ry="42" fill="url(#mangoGrad)"/>
+    <ellipse cx="42" cy="58" rx="36" ry="42" fill="url(#mangoShine)"/>
+    <!-- Speckles (organic texture) -->
+    <circle cx="28" cy="70" r="0.9" fill="#8E3A0B" opacity="0.55"/>
+    <circle cx="50" cy="78" r="0.7" fill="#8E3A0B" opacity="0.55"/>
+    <circle cx="38" cy="88" r="0.8" fill="#8E3A0B" opacity="0.45"/>
+    <circle cx="60" cy="66" r="0.6" fill="#8E3A0B" opacity="0.45"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="125" y="48" font-family="'Instrument Sans', 'Helvetica Neue', sans-serif" font-weight="500" font-size="13" letter-spacing="5.8" fill="#6B5A4C">INDIANA</text>
+  <text x="123" y="98" font-family="Fraunces, 'Playfair Display', serif" font-weight="400" font-style="italic" font-size="54" fill="#C8561A">Delights</text>
+  <line x1="125" y1="111" x2="335" y2="111" stroke="#C8561A" stroke-width="0.8"/>
+  <text x="125" y="125" font-family="'Instrument Sans', sans-serif" font-weight="400" font-size="8.5" letter-spacing="3.4" fill="#6B5A4C">MANGOES · FLOWERS · CARMEL, IN</text>
+</svg>
